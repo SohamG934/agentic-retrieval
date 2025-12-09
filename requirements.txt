@@ -1,0 +1,5 @@
+streamlit
+opensearch-py
+ollama
+pandas
+python-dotenv
