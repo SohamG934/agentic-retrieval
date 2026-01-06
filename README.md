@@ -3,7 +3,7 @@
 
 # 🎻 Agentic Hybrid Retrieval (Glass Box Demo)
 
-A transparent, "Glass Box" demonstration of **Agentic RAG** using **OpenSearch** and **Local LLMs** (Ollama).
+A transparent, "Glass Box" demonstration of **Agentic RAG** using **OpenSearch** and **Local LLMs** (Ollama). Can work with both open sourced and legacy models.
 
 This project demonstrates how to orchestrate a "Conductor" (an LLM Agent) to dynamically control an "Orchestra" (OpenSearch Hybrid Search Pipeline). It visualizes the chain-of-thought reasoning, query translation, and the specific weights used to retrieve results.
 
